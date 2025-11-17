@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "git": {
+        "branch": "main",
+        "origin_url": "https://github.com/fabrimatt/projeto_vendas.git",
+        "commit": "653cc38d832ed899fade3f483a8b23dabf2b7894",
+        "bundle_root_path": "bundle"
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Users/fabricio@codifike.com.br/projeto_vendas/bundle"
+    },
+    "resources": {
+      "jobs": {
+        "job01": {
+          "id": "444208139712839",
+          "relative_path": "resources/projeto_vendas_sql.job.yml"
+        }
+      }
+    },
+    "presets": {
+      "source_linked_deployment": true
+    }
+  },
+  "extra": {
+    "git_folder_path": "/Workspace/Users/fabricio@codifike.com.br/projeto_vendas"
+  }
+}

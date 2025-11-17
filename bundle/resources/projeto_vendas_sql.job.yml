@@ -1,0 +1,24 @@
+resources:
+  jobs:
+    job01:
+      name: job01
+      tasks:
+        - task_key: tabela_bronze
+          notebook_task:
+            notebook_path: ../src/tabela_bronze.ipynb
+            source: WORKSPACE
+          existing_cluster_id: ${var.warehouse_id}
+        - task_key: tabela_silver
+          depends_on:
+            - task_key: tabela_bronze
+          notebook_task:
+            notebook_path: ../src/tabela_silver.ipynb
+            source: WORKSPACE
+          existing_cluster_id: ${var.warehouse_id}
+      queue:
+        enabled: true
+      parameters:
+        - name: catalog_name
+          default: ${var.catalog_dev}
+        - name: schema_name
+          default: ${var.schema_dev}
